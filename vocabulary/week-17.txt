@@ -1,0 +1,20 @@
+Я имею в виду, что…	Tarkoitan, että…
+Можешь уточнить?	Voitko tarkentaa?
+Я попробую объяснить по-другому.	Yritän selittää toisella tavalla.
+Например…	Esimerkiksi…
+Поэтому я предлагаю, чтобы…	Siksi ehdotan, että…
+Проблема в том, что я не получил подтверждение.	Ongelma on se, että en saanut vahvistusta.
+Из-за этого я не знаю, действует ли бронирование.	Sen takia en tiedä, onko varaus voimassa.
+Не могли бы вы проверить моё бронирование?	Voisitteko tarkistaa varaukseni?
+Вчера я позвонил, но никто не ответил.	Soitin eilen, mutta kukaan ei vastannut.
+Я уже отправил сообщение.	Olen jo lähettänyt viestin.
+Я ещё не получил ответ.	En ole vielä saanut vastausta.
+Я пользуюсь этой услугой уже год.	Olen käyttänyt tätä palvelua vuoden.
+На прошлой неделе я пользовался ей дважды.	Viime viikolla käytin sitä kaksi kertaa.
+На мой взгляд, обслуживание должно быть более понятным.	Mielestäni palvelun pitäisi olla selkeämpää.
+Это важно, потому что ошибки вызывают лишнюю работу.	Se on tärkeää, koska virheet aiheuttavat ylimääräistä työtä.
+Я хочу исправить то, что только что сказал.	Haluan korjata sen, mitä juuri sanoin.
+Я имел в виду завтра, а не сегодня.	Tarkoitin huomista, en tätä päivää.
+Можно я объясню сначала?	Voinko selittää alusta?
+Какая информация вам ещё нужна?	Mitä tietoja vielä tarvitsette?
+Пожалуйста, пришлите подтверждение сегодня.	Lähettäkää vahvistus tänään, kiitos.

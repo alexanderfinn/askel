@@ -1,0 +1,29 @@
+Можешь повторить вопрос?	Voitko toistaa kysymyksen?
+Я имею в виду…	Tarkoitan…
+Например…	Esimerkiksi…
+С другой стороны…	Toisaalta…
+Спасибо за помощь.	Kiitos avusta.
+Меня зовут…	Minun nimeni on…
+Я родом из…	Olen kotoisin…
+Я говорю по-английски.	Puhun englantia.
+Я изучаю финский язык.	Opiskelen suomea.
+Тебе подходит вторник?	Sopiiko tiistai sinulle?
+Встретимся в половине третьего?	Tavataanko puoli kolmelta?
+Хочешь пойти с нами / со мной?	Haluatko tulla mukaan?
+Спасибо за приглашение!	Kiitos kutsusta!
+Я с удовольствием приду.	Tulen mielelläni.
+Я хотел бы записаться на приём.	Haluaisin varata ajan.
+Я болею уже три дня.	Olen ollut sairas kolme päivää.
+Я предпочитаю готовить дома.	Teen mieluummin ruokaa kotona.
+Я считаю, что домашняя еда вкусная.	Minusta kotiruoka on hyvää.
+Я согласен с тобой.	Olen samaa mieltä kanssasi.
+Это изменение помогло бы многим людям.	Tämä muutos auttaisi monia ihmisiä.
+Можно было бы сначала попробовать один вечер в неделю.	Voisimme kokeilla ensin yhtä iltaa viikossa.
+Проблема в том, что я не получил подтверждение.	Ongelma on se, että en saanut vahvistusta.
+Не могли бы вы проверить моё бронирование?	Voisitteko tarkistaa varaukseni?
+В заключение хочу поблагодарить вас за помощь.	Lopuksi haluan kiittää teitä avusta.
+Итак, мы договорились о встрече в понедельник.	Sovimme siis tapaamisesta maanantaina.
+Что будет следующим шагом?	Mikä on seuraava vaihe?
+Правильно ли я понял, что вы позвоните мне?	Ymmärsinkö oikein, että soitatte minulle?
+Я сообщу, если ситуация изменится.	Ilmoitan, jos tilanne muuttuu.
+Спасибо, теперь всё понятно.	Kiitos, nyt asia on selvä.

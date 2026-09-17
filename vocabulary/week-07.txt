@@ -1,0 +1,50 @@
+здоровье	terveys
+симптом	oire
+боль	kipu
+температура (при болезни)	kuume
+кашель	yskä
+насморк	nuha
+боль в горле	kurkkukipu
+головная боль	päänsärky
+головокружение	huimaus
+медицинский центр	terveyskeskus
+медсестра / медбрат	sairaanhoitaja
+врач	lääkäri
+приём (у специалиста)	vastaanotto
+лекарство	lääke
+рецепт (на лекарство)	resepti
+аптека	apteekki
+Я болею уже…	Olen ollut sairas…
+Вчера у меня было…	Eilen minulla oli…
+Я хотел бы записаться на приём.	Haluaisin varata ajan.
+Можно перенести мой приём на другое время?	Voinko vaihtaa ajan?
+Что мне нужно сделать?	Mitä minun täytyy tehdä?
+Я болею уже три дня.	Olen ollut sairas kolme päivää.
+Симптомы начались в понедельник.	Oireet alkoivat maanantaina.
+Вчера у меня была высокая температура.	Eilen minulla oli korkea kuume.
+У меня болит живот.	Minulla on vatsakipua.
+У меня болит спина.	Selkääni sattuu.
+Мне трудно дышать.	Minun on vaikea hengittää.
+Боль усилилась.	Kipu on pahentunut.
+Я уже принял лекарство.	Olen jo ottanut lääkettä.
+У меня раньше не было таких симптомов.	Minulla ei ole ollut tällaisia oireita aikaisemmin.
+Можно записаться на сегодня?	Voinko saada ajan tälle päivälle?
+Есть ли свободное время утром?	Onko aamulla vapaita aikoja?
+Мне нужно отменить приём.	Minun täytyy perua aika.
+Я не смогу прийти, потому что я на работе.	En pääse tulemaan, koska olen töissä.
+Подойдёт ли завтра в десять?	Sopiiko huomenna kello kymmenen?
+Повторю: в четверг в девять.	Toistan: torstaina kello yhdeksän.
+Мне нужно прийти натощак?	Täytyykö minun tulla syömättä?
+Можно есть перед обследованием?	Saanko syödä ennen tutkimusta?
+Как часто принимать это лекарство?	Kuinka usein tätä lääkettä otetaan?
+Мне нужна справка о болезни.	Tarvitsen sairauslomatodistuksen.
+Мне нужен переводчик.	Tarvitsen tulkin.
+У меня аллергия на это лекарство.	Olen allerginen tälle lääkkeelle.
+Я принимаю это лекарство каждый день.	Käytän tätä lääkettä joka päivä.
+Можно получить инструкцию в письменном виде?	Voinko saada ohjeen kirjallisena?
+Когда будут готовы результаты?	Milloin tulokset valmistuvat?
+Кому мне позвонить, если мне станет хуже?	Kenelle soitan, jos vointini huononee?
+Нужна срочная помощь.	Tarvitaan kiireellistä apua.
+Произошёл несчастный случай.	On tapahtunut onnettomuus.
+Нужна скорая помощь.	Tarvitaan ambulanssi.
+Адрес —…	Osoite on…

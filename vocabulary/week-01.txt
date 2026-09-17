@@ -1,0 +1,78 @@
+Меня зовут…	Minun nimeni on…
+Я…	Olen…
+Я родом из…	Olen kotoisin…
+Я живу в Финляндии.	Asun Suomessa.
+Я живу в Хельсинки.	Asun Helsingissä.
+Я живу в Финляндии уже десять лет.	Olen asunut Suomessa jo kymmenen vuotta.
+Я переехал в Финляндию десять лет назад.	Muutin Suomeen kymmenen vuotta sitten.
+Я говорю по-русски.	Puhun venäjää.
+Я говорю по-английски.	Puhun englantia.
+Я немного говорю по-фински.	Puhun vähän suomea.
+Я изучаю финский язык.	Opiskelen suomea.
+Я хочу лучше говорить по-фински.	Haluan puhua suomea paremmin.
+Когда я переехал в Финляндию, я совсем не говорил по-фински.	Kun muutin Suomeen, en puhunut suomea ollenkaan.
+Сейчас я понимаю намного больше.	Nyt ymmärrän paljon enemmän.
+Я интересуюсь…	Olen kiinnostunut…
+В свободное время…	Vapaa-ajallani…
+Мне нравится…	Tykkään…
+Мне не нравится…	En tykkää…
+Я считаю, что…	Minusta…
+По моему мнению…	Mielestäni…
+Для меня это важно.	Se on minulle tärkeää.
+Мне нравится жить в Финляндии.	Tykkään asua Suomessa.
+В Финляндии спокойно.	Suomessa on rauhallista.
+В Финляндии красивая природа.	Suomessa on kaunis luonto.
+Лучшее в Финляндии — это природа.	Parasta Suomessa on luonto.
+Иногда здесь трудно найти друзей.	Täällä on joskus vaikea saada ystäviä.
+Я хотел бы познакомиться с новыми людьми.	Haluaisin tutustua uusiin ihmisiin.
+семья	perhe
+родители	vanhemmat
+мать	äiti
+отец	isä
+муж	aviomies
+жена	vaimo
+супруг / супруга	puoliso
+партнёр	kumppani
+ребёнок	lapsi
+дети	lapset
+сын	poika
+дочь	tytär
+брат	veli
+сестра	sisko
+бабушка	isoäiti
+дедушка	isoisä
+родственник	sukulainen
+друг	ystävä
+имя	etunimi
+фамилия	sukunimi
+родной язык	äidinkieli
+профессия	ammatti
+студент / учащийся	opiskelija
+Я живу…	Asun…
+У меня есть…	Minulla on…
+Я иду на работу.	Menen töihin.
+Можешь повторить?	Voitko sanoa uudestaan?
+Как тебя зовут?	Mikä sinun nimesi on?
+Откуда ты родом?	Mistä olet kotoisin?
+Где ты живёшь?	Missä asut?
+На каких языках ты говоришь?	Mitä kieliä puhut?
+Куда ты идёшь?	Mihin menet?
+Я иду на курс финского языка.	Menen suomen kurssille.
+Я учусь каждый день.	Opiskelen joka päivä.
+Я работаю в магазине.	Työskentelen kaupassa.
+Я живу со своей семьёй.	Asun perheeni kanssa.
+Мне тридцать лет.	Olen kolmekymmentä vuotta vanha.
+У меня есть двое детей.	Minulla on kaksi lasta.
+У меня нет детей.	Minulla ei ole lapsia.
+Что ты делаешь в свободное время?	Mitä teet vapaa-ajallasi?
+Мне нравится читать, потому что это расслабляет.	Tykkään lukea, koska se rentouttaa.
+Приятно познакомиться.	Hauska tutustua.
+Как дела?	Mitä kuuluu?
+Хорошо, спасибо. А у тебя?	Hyvää, kiitos. Entä sinulle?
+Извини, я не понимаю.	Anteeksi, en ymmärrä.
+Можешь говорить медленнее?	Voitko puhua hitaammin?
+Как это сказать по-фински?	Miten tämä sanotaan suomeksi?
+Можешь написать это?	Voitko kirjoittaa sen?
+Давай учиться вместе.	Opiskellaan yhdessä.
+Какой у тебя номер телефона?	Mikä sinun puhelinnumerosi on?
+До завтра!	Nähdään huomenna!

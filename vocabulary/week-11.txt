@@ -1,0 +1,40 @@
+С другой стороны…	Toisaalta…
+Хотя…	Vaikka…
+Обычно…	Yleensä…
+Иногда…	Joskus…
+Это лучше, потому что…	Tämä on parempi, koska…
+общественный транспорт	joukkoliikenne
+район проживания	asuinalue
+транспортное сообщение	liikenneyhteydet
+час пик	ruuhka-aika
+велосипедная дорожка	pyörätie
+парковочное место	pysäköintipaikka
+безопасность	turvallisuus
+Я обычно езжу на работу на автобусе.	Menen yleensä töihin bussilla.
+Иногда я пользуюсь машиной.	Joskus käytän autoa.
+Автобус дешевле машины.	Bussi on halvempi kuin auto.
+На машине можно ехать прямо до места.	Autolla pääsee suoraan perille.
+В поезде можно читать или работать.	Junassa voi lukea tai tehdä töitä.
+С другой стороны, автобусы не всегда ходят вовремя.	Toisaalta bussit eivät aina kulje ajoissa.
+Хотя билет дорогой, я выбираю поезд.	Vaikka lippu on kallis, valitsen junan.
+Поездка на велосипеде занимает столько же времени.	Pyörämatka kestää yhtä kauan.
+Дорога на работу здесь короче.	Työmatka on täällä lyhyempi.
+Услуги находятся в пешей доступности.	Palvelut ovat kävelymatkan päässä.
+В нашем районе слишком много шума.	Alueellamme on liikaa melua.
+Здесь безопасно гулять вечером.	Täällä on turvallista kävellä illalla.
+Я хотел бы, чтобы здесь было больше зелёных зон.	Haluaisin, että täällä olisi enemmän viheralueita.
+Автобусы должны ходить чаще.	Bussien pitäisi kulkea useammin.
+Детям нужна безопасная дорога в школу.	Lapset tarvitsevat turvallisen koulumatkan.
+Пожилым людям нужны услуги поблизости.	Ikäihmiset tarvitsevat palveluja lähellä.
+Я рекомендую поезд, потому что он удобнее.	Suosittelen junaa, koska se on mukavampi.
+Оба варианта возможны.	Molemmat vaihtoehdot ovat mahdollisia.
+доступность (без физических барьеров)	esteettömyys
+Подходит ли этот вход для инвалидной коляски?	Sopiiko tämä sisäänkäynti pyörätuolille?
+В здании нужен лифт.	Rakennuksessa tarvitaan hissi.
+Не у всех есть возможность пользоваться машиной.	Kaikilla ei ole mahdollisuutta käyttää autoa.
+Более хорошее освещение повысило бы безопасность.	Parempi valaistus parantaisi turvallisuutta.
+Я бы хотел больше скамеек в парке.	Toivoisin puistoon lisää penkkejä.
+Это особенно помогло бы семьям с детьми.	Se auttaisi erityisesti lapsiperheitä.
+Расходы тоже нужно учитывать.	Myös kustannukset pitää ottaa huomioon.
+По сравнению с прошлым годом ситуация лучше.	Viime vuoteen verrattuna tilanne on parempi.
+Я считаю, что преимуществ больше, чем недостатков.	Mielestäni etuja on enemmän kuin haittoja.

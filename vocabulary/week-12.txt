@@ -1,0 +1,40 @@
+Я хотел бы предложить…	Haluaisin ehdottaa…
+Не могли бы вы…?	Voisitteko…?
+По моему мнению…	Minun mielestäni…
+Например…	Esimerkiksi…
+С другой стороны…	Toisaalta…
+просьба	pyyntö
+предложение	ehdotus
+решение (проблемы)	ratkaisu
+изменение	muutos
+влияние	vaikutus
+Я хотел бы попросить изменить время работы.	Haluaisin pyytää muutosta aukioloaikoihin.
+Не могли бы вы держать библиотеку открытой дольше?	Voisitteko pitää kirjaston auki pidempään?
+Я не успеваю туда после работы.	En ehdi sinne töiden jälkeen.
+Например, я заканчиваю работу в шесть.	Esimerkiksi lopetan työt kuudelta.
+Это изменение помогло бы многим людям.	Tämä muutos auttaisi monia ihmisiä.
+С другой стороны, это стоило бы дороже.	Toisaalta se maksaisi enemmän.
+Можно было бы сначала попробовать один вечер в неделю.	Voisimme kokeilla ensin yhtä iltaa viikossa.
+Вы могли бы сообщить мне о решении?	Voisitteko ilmoittaa minulle päätöksestä?
+Когда изменение вступит в силу?	Milloin muutos tulee voimaan?
+Я был в похожей ситуации.	Olen ollut samanlaisessa tilanteessa.
+В прошлом году я пользовался этой услугой часто.	Viime vuonna käytin tätä palvelua usein.
+Поэтому я понимаю эту проблему.	Siksi ymmärrän tämän ongelman.
+Хорошая сторона в том, что услуга рядом.	Hyvä puoli on se, että palvelu on lähellä.
+Плохая сторона — короткое время работы.	Huono puoli on lyhyt aukioloaika.
+Я был бы готов немного доплатить.	Olisin valmis maksamaan hieman lisää.
+Это не решает всю проблему.	Se ei ratkaise koko ongelmaa.
+Но это было бы хорошим началом.	Se olisi kuitenkin hyvä alku.
+Я хотел бы услышать, что вы думаете.	Haluaisin kuulla, mitä ajattelette.
+Спасибо, что рассмотрели моё предложение.	Kiitos, että harkitsette ehdotustani.
+Буду ждать вашего ответа.	Jään odottamaan vastaustanne.
+Не могли бы вы объяснить это подробнее?	Voisitteko selittää tämän tarkemmin?
+Можно получить дополнительную информацию по электронной почте?	Voisinko saada lisätietoja sähköpostitse?
+Мне хотелось бы решить вопрос до пятницы.	Toivoisin, että asia ratkaistaan ennen perjantaita.
+Если это невозможно, что вы предлагаете?	Jos se ei ole mahdollista, mitä ehdotatte?
+Этот вариант подходит мне при одном условии.	Tämä vaihtoehto sopii minulle yhdellä ehdolla.
+Я могу прийти, если время изменят.	Voin tulla, jos aikaa muutetaan.
+Мы можем найти компромисс.	Voimme löytää kompromissin.
+Давайте подтвердим договорённость письменно.	Vahvistetaan sopimus kirjallisesti.
+Суть в том, что всем нужна понятная информация.	Olennaista on, että kaikki tarvitsevat selkeää tietoa.
+В целом я считаю предложение хорошим.	Kaiken kaikkiaan pidän ehdotusta hyvänä.

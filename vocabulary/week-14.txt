@@ -1,0 +1,30 @@
+Симптомы начались…	Oireet alkoivat…
+Я плохо спал.	Olen nukkunut huonosti.
+Мне нужно было бы новое время приёма.	Tarvitsisin uuden ajan.
+Ты мог бы попробовать…	Voisit kokeilla…
+Отдых важен, потому что…	Lepo on tärkeää, koska…
+самочувствие	vointi
+восстановление	palautuminen
+нагрузка	kuormitus
+Я устаю уже несколько недель.	Olen ollut väsynyt jo useita viikkoja.
+Вчера я не смог пойти на работу.	Eilen en pystynyt menemään töihin.
+Сейчас я чувствую себя немного лучше.	Nyt voin hieman paremmin.
+Я хотел бы перенести приём на следующую неделю.	Haluaisin siirtää ajan ensi viikolle.
+В среду я не смогу прийти.	En pääse tulemaan keskiviikkona.
+Как отменить запись через интернет?	Miten ajan voi perua verkossa?
+Подходит ли эта группа начинающим?	Sopiiko tämä ryhmä aloittelijoille?
+У меня болит колено, поэтому я не могу бегать.	Polveni on kipeä, joten en voi juosta.
+Можно заниматься в своём темпе?	Voiko harjoitella omaan tahtiin?
+Тебе стоило бы делать больше перерывов.	Sinun kannattaisi pitää enemmän taukoja.
+Ты мог бы попробовать спокойные прогулки.	Voisit kokeilla rauhallista kävelyä.
+Даже короткий перерыв помогает.	Lyhytkin tauko auttaa.
+В повседневной жизни слишком много спешки.	Arjessa on liikaa kiirettä.
+Я считаю, что время для отдыха нужно планировать.	Mielestäni lepoaika täytyy suunnitella.
+психическое здоровье	mielenterveys
+Мне трудно сосредоточиться.	Minun on vaikea keskittyä.
+В последнее время я испытываю стресс.	Olen ollut viime aikoina stressaantunut.
+Я хотел бы поговорить с кем-нибудь.	Haluaisin puhua jonkun kanssa.
+Мне нужна поддержка в повседневной жизни.	Tarvitsen tukea arjessa.
+Не нужно со всем справляться одному.	Kaikesta ei tarvitse selvitä yksin.
+Я стараюсь соблюдать регулярный режим сна.	Yritän pitää säännöllisen unirytmin.
+Общение с друзьями помогает мне расслабиться.	Ystävien kanssa oleminen auttaa minua rentoutumaan.

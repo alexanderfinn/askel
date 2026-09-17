@@ -1,0 +1,69 @@
+дом	koti
+жильё	asuminen
+квартира	asunto
+многоквартирный дом	kerrostalo
+частный дом	omakotitalo
+комната	huone
+кухня	keittiö
+ванная комната	kylpyhuone
+спальня	makuuhuone
+гостиная	olohuone
+балкон	parveke
+сауна	sauna
+двор	piha
+сосед	naapuri
+арендная плата	vuokra
+арендодатель	vuokranantaja
+переезд	muutto
+Я живу в квартире.	Asun asunnossa.
+Я живу в многоквартирном доме.	Asun kerrostalossa.
+Моя квартира довольно маленькая.	Asuntoni on melko pieni.
+Моя квартира светлая и уютная.	Asuntoni on valoisa ja viihtyisä.
+В квартире две комнаты и кухня.	Asunnossa on kaksi huonetta ja keittiö.
+Мне нравится мой район.	Pidän asuinalueestani.
+Рядом есть магазин.	Lähellä on kauppa.
+Рядом находится автобусная остановка.	Lähellä on bussipysäkki.
+До центра недалеко.	Keskustaan ei ole pitkä matka.
+Район тихий.	Alue on rauhallinen.
+Я плачу аренду каждый месяц.	Maksan vuokran joka kuukausi.
+Я ищу новую квартиру.	Etsin uutta asuntoa.
+Я хотел бы переехать.	Haluaisin muuttaa.
+В моей квартире проблема.	Asunnossani on ongelma.
+Отопление не работает.	Lämmitys ei toimi.
+В квартире слишком холодно.	Asunnossa on liian kylmä.
+В квартире нет горячей воды.	Asunnossa ei ole lämmintä vettä.
+Кран протекает.	Hana vuotaa.
+Стиральная машина не работает.	Pesukone ei toimi.
+Не могли бы вы прийти посмотреть?	Voisitteko tulla katsomaan?
+Когда это можно починить?	Milloin tämän voi korjata?
+Надеюсь, проблему скоро решат.	Toivon, että ongelma ratkaistaan pian.
+На кухне есть…	Keittiössä on…
+Я иду домой.	Menen kotiin.
+Я иду из дома.	Tulen kotoa.
+Я живу недалеко от…	Asun lähellä…
+Когда я могу прийти посмотреть квартиру?	Milloin voin tulla katsomaan asuntoa?
+однокомнатная квартира	yksiö
+двухкомнатная квартира	kaksio
+этаж	kerros
+лифт	hissi
+мебель	huonekalut
+договор аренды	vuokrasopimus
+залог за аренду	vuokravakuus
+Моя любимая комната — гостиная.	Lempihuoneeni on olohuone.
+Я живу на третьем этаже.	Asun kolmannessa kerroksessa.
+Стол находится рядом с окном.	Pöytä on ikkunan vieressä.
+Магазин напротив школы.	Kauppa on koulua vastapäätä.
+Идите прямо и поверните налево.	Menkää suoraan ja kääntykää vasemmalle.
+Поверните направо на перекрёстке.	Kääntykää oikealle risteyksessä.
+От дома до остановки пять минут пешком.	Kotoa on viiden minuutin kävelymatka pysäkille.
+Я увидел ваше объявление о квартире.	Näin asuntoilmoituksenne.
+Квартира ещё свободна?	Onko asunto vielä vapaa?
+Входит ли вода в арендную плату?	Sisältyykö vesi vuokraan?
+Нужно ли за электричество платить отдельно?	Pitääkö sähköstä maksaa erikseen?
+Когда можно въехать в квартиру?	Milloin asuntoon voi muuttaa?
+Разрешены ли домашние животные?	Ovatko lemmikit sallittuja?
+Где находится прачечная?	Missä pesutupa on?
+В доме будет отключение воды.	Talossa on vesikatko.
+Пожалуйста, закройте входную дверь.	Sulkekaa ulko-ovi, kiitos.
+В подъезде нельзя курить.	Porraskäytävässä ei saa tupakoida.
+Я хотел бы договориться о просмотре.	Haluaisin sopia asuntonäytöstä.

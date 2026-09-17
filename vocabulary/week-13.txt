@@ -1,0 +1,30 @@
+Я работаю…	Työskentelen…
+Я учусь / изучаю…	Opiskelen…
+Могу я поменять смену?	Voisinko vaihtaa vuoroa?
+Я хотел бы получить дополнительную информацию о…	Haluaisin lisätietoja…
+Для меня важно, чтобы…	Minulle on tärkeää, että…
+опыт работы	työkokemus
+повышение квалификации / дополнительное обучение	täydennyskoulutus
+учебная плата (за курс)	kurssimaksu
+Я работаю в этой сфере уже пять лет.	Olen työskennellyt tällä alalla viisi vuotta.
+На прошлой работе я обслуживал клиентов.	Edellisessä työssäni palvelin asiakkaita.
+Я умею работать самостоятельно.	Osaan työskennellä itsenäisesti.
+Я хотел бы развивать свои навыки.	Haluaisin kehittää taitojani.
+Мне нужно уйти раньше из-за приёма у врача.	Minun täytyy lähteä aikaisemmin lääkäriajan takia.
+Я могу отработать эти часы завтра.	Voin tehdä nämä tunnit huomenna.
+Кому нужно сообщить об отсутствии?	Kenelle poissaolosta pitää ilmoittaa?
+Когда заканчивается запись на курс?	Milloin kurssille ilmoittautuminen päättyy?
+Какой уровень языка требуется на курсе?	Millaista kielitaitoa kurssilla vaaditaan?
+Можно ли участвовать дистанционно?	Voiko osallistua etänä?
+Я лучше учусь на практике.	Opin paremmin tekemällä.
+На занятиях я могу сразу задать вопрос.	Oppitunnilla voin kysyä heti.
+На работе я узнаю много полезных слов.	Töissä opin paljon hyödyllisiä sanoja.
+Обучение стоит продолжать и во взрослом возрасте.	Opiskelua kannattaa jatkaa myös aikuisena.
+заявление о приёме на работу	työhakemus
+собеседование	työhaastattelu
+Я хочу подать заявление на эту работу.	Haluan hakea tätä työpaikkaa.
+К заявлению я приложил своё резюме.	Liitin hakemukseen ansioluetteloni.
+Я могу приступить к работе в следующем месяце.	Voin aloittaa työt ensi kuussa.
+Я хотел бы обсудить свои рабочие обязанности.	Haluaisin keskustella työtehtävistäni.
+Можешь показать, как это делается?	Voitko näyttää, miten tämä tehdään?
+Я не понял инструкцию по технике безопасности.	En ymmärtänyt turvallisuusohjetta.

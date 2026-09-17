@@ -1,0 +1,78 @@
+еда	ruoka
+завтрак	aamupala
+обед	lounas
+ужин	päivällinen
+хлеб	leipä
+молоко	maito
+сыр	juusto
+мясо	liha
+курица	kana
+рыба	kala
+овощи	vihannekset
+фрукты	hedelmät
+картофель	peruna
+рис	riisi
+кофе	kahvi
+чай	tee
+вода	vesi
+напиток	juoma
+ресторан	ravintola
+кафе	kahvila
+меню	ruokalista
+Я голоден.	Minulla on nälkä.
+Я хочу пить.	Minulla on jano.
+Я готовлю еду почти каждый день.	Teen ruokaa melkein joka päivä.
+Обычно я ем дома.	Yleensä syön kotona.
+Иногда я ем в ресторане.	Joskus syön ravintolassa.
+Моё любимое блюдо —…	Lempiruokani on…
+Я люблю рыбу.	Pidän kalasta.
+Я не ем мясо.	En syö lihaa.
+Я не пью кофе.	En juo kahvia.
+Я стараюсь питаться здоровой пищей.	Yritän syödä terveellisesti.
+Я хотел бы…	Haluaisin…
+Можно мне…?	Saisinko…?
+Можно мне кофе?	Saisinko kahvia?
+Можно мне меню?	Saisinko ruokalistan?
+Я возьму это.	Otan tämän.
+Что вы рекомендуете?	Mitä suosittelette?
+Что входит в это блюдо?	Mitä tässä ruoassa on?
+Это очень вкусно.	Tämä on todella hyvää.
+Еда слишком солёная.	Ruoka on liian suolaista.
+Еда слишком холодная.	Ruoka on liian kylmää.
+Я заказал другое блюдо.	Tilasin eri ruoan.
+Можно счёт, пожалуйста?	Saisinko laskun, kiitos?
+магазин	kauppa
+покупки	ostokset
+продукт	tuote
+цена	hinta
+дешёвый	halpa
+дорогой	kallis
+касса	kassa
+чек	kuitti
+наличные	käteinen
+карта	kortti
+скидка	alennus
+предложение / акция	tarjous
+продавец	myyjä
+Где я могу найти…?	Mistä löydän…?
+Сколько это стоит?	Kuinka paljon tämä maksaa?
+Это продаётся со скидкой?	Onko tämä alennuksessa?
+Есть ли у вас более дешёвый вариант?	Onko teillä halvempaa vaihtoehtoa?
+Можно заплатить картой?	Voinko maksaa kortilla?
+Я хотел бы кофе.	Haluaisin kahvia.
+Сколько это стоит?	Paljonko tämä maksaa?
+Где находится…?	Missä on…?
+Мне нужна помощь.	Tarvitsen apua.
+Я куплю литр молока и два яблока.	Ostan litran maitoa ja kaksi omenaa.
+У вас есть этот товар в наличии?	Onko teillä tätä tuotetta varastossa?
+Когда он снова появится в продаже?	Milloin sitä tulee taas myyntiin?
+Есть ли в этом блюде орехи?	Onko tässä ruoassa pähkinöitä?
+У меня аллергия на орехи.	Olen allerginen pähkinöille.
+Есть ли у вас безглютеновый вариант?	Onko teillä gluteeniton vaihtoehto?
+Можно без молока, пожалуйста?	Ilman maitoa, kiitos.
+С собой, пожалуйста.	Mukaan, kiitos.
+Я буду есть здесь.	Syön täällä.
+Хочешь прийти на ужин в субботу?	Haluatko tulla syömään lauantaina?
+Есть ли что-то, чего ты не ешь?	Onko jotain, mitä et syö?
+Нужно ли взять талон электронной очереди?	Pitääkö minun ottaa vuoronumero?
+Цена на чеке неправильная.	Kuitissa oleva hinta on väärä.

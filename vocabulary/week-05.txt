@@ -1,0 +1,50 @@
+свободное время	vapaa-aika
+хобби / увлечение	harrastus
+мероприятие	tapahtuma
+концерт	konsertti
+выставка	näyttely
+библиотека	kirjasto
+бассейн	uimahalli
+спортзал	kuntosali
+прогулка	kävely
+билет на мероприятие	pääsylippu
+В прошлые выходные…	Viime viikonloppuna…
+Я сходил / побывал…	Kävin…
+Я был…	Olin…
+После этого я пошёл…	Sen jälkeen menin…
+Хочешь пойти с нами / со мной?	Haluatko tulla mukaan?
+Вчера я встретился с другом.	Tapasin eilen ystävän.
+В субботу мы ходили в кино.	Kävimme lauantaina elokuvissa.
+Мы смотрели финский фильм.	Katsoimme suomalaisen elokuvan.
+Фильм начался в семь.	Elokuva alkoi seitsemältä.
+После фильма мы поели в ресторане.	Elokuvan jälkeen söimme ravintolassa.
+Я вернулся домой поздно.	Palasin kotiin myöhään.
+Я хорошо провёл время.	Minulla oli hauskaa.
+Я начал это хобби год назад.	Aloitin tämän harrastuksen vuosi sitten.
+Я занимаюсь плаванием.	Harrastan uintia.
+Раньше я играл в футбол.	Ennen pelasin jalkapalloa.
+Я научился плавать в детстве.	Opin uimaan lapsena.
+Мой друг пригласил меня с собой.	Ystäväni kutsui minut mukaan.
+Это было интересно.	Se oli mielenkiintoista.
+Сначала это было трудно.	Aluksi se oli vaikeaa.
+Позже стало легче.	Myöhemmin se helpottui.
+Я хотел бы попробовать новое хобби.	Haluaisin kokeilla uutta harrastusta.
+Мероприятие проходит в парке.	Tapahtuma järjestetään puistossa.
+Вход бесплатный.	Sisäänpääsy on ilmainen.
+Концерт начинается в восемь.	Konsertti alkaa kahdeksalta.
+Давай встретимся у входа.	Tavataan sisäänkäynnin luona.
+Я куплю билеты заранее.	Ostan liput etukäteen.
+Кто ещё придёт?	Kuka muu tulee?
+Сколько длится мероприятие?	Kuinka kauan tapahtuma kestää?
+Возьми с собой тёплую одежду.	Ota lämpimät vaatteet mukaan.
+После этого мы можем выпить кофе.	Sen jälkeen voimme juoda kahvia.
+Спасибо за приглашение!	Kiitos kutsusta!
+Я с удовольствием приду.	Tulen mielelläni.
+К сожалению, я уже договорился о другом.	Valitettavasti olen jo sopinut muuta.
+Может быть, в другой раз.	Ehkä toisella kertaa.
+Поздравляю с днём рождения!	Hyvää syntymäpäivää!
+Поздравляю с новой работой!	Onnea uudesta työpaikasta!
+Можно взять с собой друга?	Voinko ottaa ystävän mukaan?
+Нужно ли записываться заранее?	Pitääkö ilmoittautua etukäteen?
+Я потерял перчатки на мероприятии.	Kadotin käsineeni tapahtumassa.
+Мне особенно понравилась музыка.	Pidin erityisesti musiikista.

@@ -1,0 +1,30 @@
+Я сортирую отходы.	Lajittelen jätteet.
+Мы могли бы…	Voisimme…
+Это было бы полезно, потому что…	Tästä olisi hyötyä, koska…
+С другой стороны…	Toisaalta…
+Каждый может…	Jokainen voi…
+окружающая среда	ympäristö
+переработка отходов	kierrätys
+биоотходы	biojäte
+смешанные отходы	sekajäte
+потребление	kulutus
+выбросы	päästöt
+Куда выбрасывать эту упаковку?	Mihin tämä pakkaus kuuluu laittaa?
+Нужно ли ополаскивать упаковку?	Pitääkö pakkaus huuhdella?
+Инструкция по сортировке непонятна.	Lajitteluohje on epäselvä.
+Я стараюсь покупать только необходимое.	Yritän ostaa vain tarpeellista.
+Я отдаю старую одежду на переработку.	Vien vanhat vaatteet kierrätykseen.
+Я сокращаю количество пищевых отходов, планируя покупки.	Vähennän ruokahävikkiä suunnittelemalla ostokset.
+Мы могли бы поставить во дворе больше контейнеров.	Voisimme lisätä pihalle jäteastioita.
+Это облегчило бы сортировку.	Se helpottaisi lajittelua.
+Новая автобусная линия уменьшила бы автомобильное движение.	Uusi bussilinja vähentäisi autoliikennettä.
+За окружающую среду отвечают и люди, и предприятия.	Ympäristöstä ovat vastuussa sekä ihmiset että yritykset.
+Даже небольшие поступки имеют значение.	Pienilläkin teoilla on merkitystä.
+изменение климата	ilmastonmuutos
+равноправие	tasa-arvo
+Я хотел бы участвовать в волонтёрской работе.	Haluaisin osallistua vapaaehtoistyöhön.
+Жители могут влиять на решения.	Asukkaat voivat vaikuttaa päätöksiin.
+Я слежу за новостями, чтобы знать, что происходит.	Seuraan uutisia, jotta tiedän, mitä tapahtuu.
+Информацию стоит проверять в нескольких источниках.	Tietoa kannattaa tarkistaa useasta lähteestä.
+У каждого должно быть право на своё мнение.	Jokaisella pitäisi olla oikeus omaan mielipiteeseen.
+Изменение должно быть справедливым для всех.	Muutoksen pitäisi olla oikeudenmukainen kaikille.

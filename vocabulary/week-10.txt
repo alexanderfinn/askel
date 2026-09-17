@@ -1,0 +1,40 @@
+Когда я приехал, …	Kun saavuin, …
+Сначала…	Ensin…
+После этого…	Sen jälkeen…
+Если у меня будет время, …	Jos minulla on aikaa, …
+Я собираюсь…	Aion…
+опыт / пережитое событие	kokemus
+воспоминание	muisto
+план	suunnitelma
+альтернатива	vaihtoehto
+цель	tavoite
+Это был незабываемый день.	Se oli unohtumaton päivä.
+Всё началось утром.	Kaikki alkoi aamulla.
+Сначала я сильно нервничал.	Aluksi minua jännitti paljon.
+Потом я познакомился с другими участниками.	Sitten tutustuin muihin osallistujiin.
+Мы вместе сделали задание.	Teimme tehtävän yhdessä.
+Во время перерыва мы разговаривали.	Tauon aikana juttelimme.
+В конце мы обменялись номерами телефонов.	Lopuksi vaihdoimme puhelinnumeroita.
+Я научился чему-то новому.	Opin jotain uutta.
+Я понял, что мне нужна дополнительная практика.	Ymmärsin, että tarvitsen lisää harjoitusta.
+После этого я стал учиться регулярно.	Sen jälkeen aloin opiskella säännöllisesti.
+На следующей неделе я запишусь на курс.	Ensi viikolla ilmoittaudun kurssille.
+Если курс заполнен, выберу другой.	Jos kurssi on täynnä, valitsen toisen.
+Когда курс начнётся, изменится мой распорядок дня.	Kun kurssi alkaa, päivärytmini muuttuu.
+Вечерний курс подходит мне лучше дневного.	Iltakurssi sopii minulle paremmin kuin päiväkurssi.
+Этот курс длится два месяца.	Tämä kurssi kestää kaksi kuukautta.
+Другой курс дешевле.	Toinen kurssi on halvempi.
+Я могу заниматься дома.	Voin opiskella kotona.
+Мне нравится учиться в группе.	Pidän ryhmässä opiskelusta.
+Если планы изменятся, я тебе сообщу.	Jos suunnitelmat muuttuvat, ilmoitan sinulle.
+Надеюсь, что всё получится.	Toivon, että kaikki onnistuu.
+Я ещё не принял решение.	En ole vielä tehnyt päätöstä.
+Я уже пробовал это раньше.	Olen jo kokeillut tätä aikaisemmin.
+В прошлый раз у меня не было времени.	Viime kerralla minulla ei ollut aikaa.
+На этот раз я подготовлюсь лучше.	Tällä kertaa valmistaudun paremmin.
+Я собираюсь продолжать, даже если будет трудно.	Aion jatkaa, vaikka se olisi vaikeaa.
+При необходимости я могу изменить план.	Tarvittaessa voin muuttaa suunnitelmaa.
+У меня есть запасной план.	Minulla on varasuunnitelma.
+Я хотел бы узнать мнение других.	Haluaisin kuulla muiden mielipiteen.
+Это зависит от того, сколько времени у меня будет.	Se riippuu siitä, kuinka paljon minulla on aikaa.
+Самое важное, чему я научился, — это терпение.	Tärkein asia, jonka opin, on kärsivällisyys.

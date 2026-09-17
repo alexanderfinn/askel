@@ -1,0 +1,20 @@
+Я не помню нужное слово, но имею в виду…	En muista oikeaa sanaa, mutta tarkoitan…
+Возможен ли другой вариант?	Onko toinen vaihtoehto mahdollinen?
+Правильно ли я понял, что…?	Ymmärsinkö oikein, että…?
+Это такой / такая…	Se on sellainen…
+Мы также можем…	Voimme myös…
+Я могу прийти только после пяти.	Voin tulla vasta viiden jälkeen.
+Если вечером нет свободного времени, подойдёт суббота.	Jos illalla ei ole vapaita aikoja, lauantai sopii.
+Можно записаться в очередь на освободившееся время?	Voinko päästä jonoon peruutusaikaa varten?
+Что означает это условие?	Mitä tämä ehto tarkoittaa?
+Можно ли изменить бронирование без дополнительной платы?	Voiko varausta muuttaa ilman lisämaksua?
+Первый вариант дешевле, но второй быстрее.	Ensimmäinen vaihtoehto on halvempi, mutta toinen on nopeampi.
+Согласно описанию, питание включено в стоимость.	Kuvauksen mukaan ateriat sisältyvät hintaan.
+Я выбрал бы второй вариант из-за расписания.	Valitsisin toisen vaihtoehdon aikataulun takia.
+Это предмет, которым открывают дверь.	Se on esine, jolla avataan ovi.
+Это место, где можно взять книги на время.	Se on paikka, josta voi lainata kirjoja.
+Можете привести пример?	Voitteko antaa esimerkin?
+Я понял основную мысль, но не все подробности.	Ymmärsin pääasian, mutta en kaikkia yksityiskohtia.
+Какой из этих вариантов вы рекомендуете?	Kumpaa näistä vaihtoehdoista suosittelette?
+Если это не получится, я выберу другую дату.	Jos se ei onnistu, valitsen toisen päivämäärän.
+Давайте ещё проверим, что мы поняли друг друга.	Tarkistetaan vielä, että ymmärsimme toisiamme.

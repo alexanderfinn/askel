@@ -1,0 +1,50 @@
+поездка	matka
+расписание	aikataulu
+пересадка	vaihto
+отправление	lähtö
+прибытие	saapuminen
+бронирование	varaus
+билет в одну сторону	menolippu
+билет туда и обратно	meno-paluulippu
+платформа	laituri
+прогноз погоды	sääennuste
+дождь	sade
+снег	lumi
+ветер	tuuli
+мороз	pakkanen
+Я не пошёл…	En mennyt…
+Завтра я собираюсь…	Huomenna aion…
+Откуда отправляется автобус?	Mistä bussi lähtee?
+Во сколько мы будем на месте?	Mihin aikaan olemme perillä?
+Если пойдёт дождь, …	Jos sataa, …
+Я не успел на поезд.	En ehtinyt junaan.
+Автобус не приехал вовремя.	Bussi ei tullut ajoissa.
+Мы не нашли гостиницу.	Emme löytäneet hotellia.
+Я забронировал номер на две ночи.	Varasin huoneen kahdeksi yöksi.
+Я хотел бы подтвердить бронирование.	Haluaisin vahvistaa varauksen.
+Бронирование на моё имя.	Varaus on minun nimelläni.
+Включён ли завтрак в стоимость?	Sisältyykö aamiainen hintaan?
+Можно изменить дату бронирования?	Voinko muuttaa varauksen päivämäärää?
+Наши планы изменились.	Suunnitelmamme muuttuivat.
+Мы поедем на следующей неделе.	Lähdemme ensi viikolla.
+Мне нужно сделать пересадку?	Pitääkö minun vaihtaa?
+С какой платформы отправляется поезд?	Miltä laiturilta juna lähtee?
+Поезд отменён.	Juna on peruttu.
+Следующий автобус отправляется через полчаса.	Seuraava bussi lähtee puolen tunnin kuluttua.
+Поездка занимает два часа.	Matka kestää kaksi tuntia.
+Завтра будет солнечно.	Huomenna on aurinkoista.
+Сегодня идёт снег.	Tänään sataa lunta.
+На улице скользко.	Ulkona on liukasta.
+На улице пять градусов мороза.	Ulkona on viisi astetta pakkasta.
+Если пойдёт дождь, останемся дома.	Jos sataa, jäämme kotiin.
+Вместо этого мы можем сходить в музей.	Voimme mennä sen sijaan museoon.
+Где можно купить билет?	Mistä voin ostaa lipun?
+Этот билет действителен в трамвае?	Onko tämä lippu voimassa raitiovaunussa?
+Где мне нужно выйти?	Missä minun pitää jäädä pois?
+Я заблудился.	Olen eksynyt.
+Можете показать маршрут на карте?	Voitteko näyttää reitin kartalta?
+Я оставил сумку в автобусе.	Jätin laukkuni bussiin.
+Где находится бюро находок?	Missä löytötavaratoimisto on?
+Во сколько нужно освободить номер?	Mihin aikaan huone pitää luovuttaa?
+Можно оставить здесь багаж?	Voinko jättää matkatavarat tänne?
+Из-за погоды мы перенесём поездку.	Siirrämme matkaa sään takia.

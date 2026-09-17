@@ -1,0 +1,69 @@
+повседневная жизнь	arki
+обычно	yleensä
+часто	usein
+иногда	joskus
+редко	harvoin
+всегда	aina
+никогда	ei koskaan
+каждый день	joka päivä
+каждую неделю	joka viikko
+утром	aamulla
+днём	päivällä
+вечером	illalla
+ночью	yöllä
+по будням	arkisin
+по выходным	viikonloppuisin
+сегодня	tänään
+вчера	eilen
+завтра	huomenna
+сначала	ensin
+потом	sitten
+после этого	sen jälkeen
+Я просыпаюсь в семь.	Herään seitsemältä.
+Я встаю около семи.	Nousen ylös noin seitsemältä.
+Я принимаю душ.	Käyn suihkussa.
+Я чищу зубы.	Pesen hampaat.
+Я одеваюсь.	Pukeudun.
+Я завтракаю.	Syön aamupalaa.
+Обычно я пью кофе утром.	Yleensä juon kahvia aamulla.
+После завтрака я иду на работу.	Aamupalan jälkeen menen töihin.
+Я начинаю работу в восемь.	Aloitan työt kahdeksalta.
+Я обедаю около двенадцати.	Syön lounasta noin kahdeltatoista.
+Я заканчиваю работу в четыре.	Lopetan työt neljältä.
+После работы я иду домой.	Töiden jälkeen menen kotiin.
+Я прихожу домой около пяти.	Tulen kotiin noin viideltä.
+Вечером я готовлю еду.	Illalla teen ruokaa.
+После ужина я смотрю телевизор.	Ruoan jälkeen katson televisiota.
+Иногда я хожу на прогулку.	Joskus käyn kävelyllä.
+Я ложусь спать около одиннадцати.	Menen nukkumaan noin yhdeltätoista.
+Вчера я ходил в магазин.	Eilen kävin kaupassa.
+Вчера я купил продукты.	Eilen ostin ruokaa.
+В прошлые выходные я ходил в лес.	Viime viikonloppuna kävin metsässä.
+Завтра мне нужно работать.	Huomenna minun täytyy mennä töihin.
+Завтра у меня выходной.	Huomenna minulla on vapaapäivä.
+По выходным у меня больше свободного времени.	Viikonloppuisin minulla on enemmän vapaa-aikaa.
+Я просыпаюсь в… часов.	Herään kello…
+Сначала…	Ensin…
+Потом…	Sitten…
+После этого…	Sen jälkeen…
+Мне нужно уходить.	Minun täytyy lähteä.
+Во сколько ты просыпаешься?	Monelta heräät?
+Что ты делаешь вечером?	Mitä teet illalla?
+Я не работаю по воскресеньям.	En työskentele sunnuntaisin.
+Я не пью кофе вечером.	En juo kahvia illalla.
+Во сколько открывается магазин?	Monelta kauppa aukeaa?
+Во сколько закрывается библиотека?	Monelta kirjasto menee kiinni?
+Магазин открыт с девяти до шести.	Kauppa on auki yhdeksästä kuuteen.
+Сегодня магазин закрыт.	Kauppa on tänään kiinni.
+По выходным я сплю дольше.	Viikonloppuisin nukun pidempään.
+У меня свободное время после работы.	Minulla on vapaa-aikaa töiden jälkeen.
+Когда тебе подходит?	Milloin sinulle sopii?
+Тебе подходит вторник?	Sopiiko tiistai sinulle?
+Встретимся в половине третьего?	Tavataanko puoli kolmelta?
+Мне больше подходит четверть четвёртого.	Varttia yli kolme sopii minulle paremmin.
+Я свободен до пяти.	Olen vapaa viiteen asti.
+Я не могу прийти, потому что мне нужно работать.	En voi tulla, koska minun täytyy tehdä töitä.
+Давай встретимся у библиотеки.	Tavataan kirjaston edessä.
+Я опоздаю на десять минут.	Myöhästyn kymmenen minuuttia.
+Можем перенести встречу на завтра?	Voimmeko siirtää tapaamisen huomiseksi?
+время работы (часы работы)	aukioloajat

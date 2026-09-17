@@ -1,0 +1,50 @@
+проблема	ongelma
+неисправность	vika
+чек	kuitti
+гарантия	takuu
+возврат	palautus
+возврат денег	rahanpalautus
+жалоба / рекламация	reklamaatio
+служба поддержки клиентов	asiakaspalvelu
+подтверждение бронирования	varausvahvistus
+номер заказа	tilausnumero
+Я купил это вчера.	Ostin tämän eilen.
+Это не работает.	Tämä ei toimi.
+Можете помочь?	Voitteko auttaa?
+Я хотел бы обменять это.	Haluaisin vaihtaa tämän.
+Я интересуюсь…	Olen kiinnostunut…
+Я купил телефон на прошлой неделе.	Ostin puhelimen viime viikolla.
+Я не получил чек.	En saanut kuittia.
+Я потерял чек.	Kadotin kuitin.
+Я хочу вернуть этот товар.	Haluan palauttaa tämän tuotteen.
+Товар сломался после первого использования.	Tuote meni rikki ensimmäisen käyttökerran jälkeen.
+В посылке не хватает одной детали.	Paketista puuttuu yksi osa.
+Я получил не тот товар.	Sain väärän tuotteen.
+В бронировании ошибка.	Varauksessa on virhe.
+Я забронировал двухместный номер.	Varasin kahden hengen huoneen.
+Дата в подтверждении неправильная.	Vahvistuksessa oleva päivämäärä on väärä.
+Можно исправить бронирование?	Voitteko korjata varauksen?
+Я хотел бы получить деньги обратно.	Haluaisin rahani takaisin.
+Можно заменить это новым?	Voitteko vaihtaa tämän uuteen?
+Кто оплачивает обратную пересылку?	Kuka maksaa palautuskulut?
+Гарантия ещё действует?	Onko takuu vielä voimassa?
+Мне нужно заполнить эту форму?	Pitääkö minun täyttää tämä lomake?
+Я приложил фотографию неисправности.	Liitin mukaan kuvan viasta.
+Я уже связался со службой поддержки.	Olen jo ottanut yhteyttä asiakaspalveluun.
+Я жду вашего ответа.	Odotan vastaustanne.
+Я не доволен обслуживанием.	En ole tyytyväinen palveluun.
+Когда вы сможете решить проблему?	Milloin voitte ratkaista ongelman?
+Этот вариант мне не подходит.	Tämä vaihtoehto ei sovi minulle.
+Можно предложить другой вариант?	Voitteko tarjota toisen vaihtoehdon?
+В итоге проблема была решена.	Lopulta ongelma ratkesi.
+Спасибо за помощь.	Kiitos avusta.
+Счёт уже оплачен.	Lasku on jo maksettu.
+С меня списали деньги дважды.	Minulta veloitettiin maksu kahdesti.
+Я не заказывал эту услугу.	En tilannut tätä palvelua.
+Я хочу отменить подписку.	Haluan perua tilauksen.
+Интернет-соединение не работает.	Internetyhteys ei toimi.
+Я забыл пароль.	Unohdin salasanan.
+Я не могу войти в систему.	En pääse kirjautumaan sisään.
+Не могли бы вы прислать новое подтверждение?	Voisitteko lähettää uuden vahvistuksen?
+Пожалуйста, сообщите о возможных расходах заранее.	Ilmoittakaa mahdollisista kuluista etukäteen, kiitos.
+К кому мне следует обратиться?	Keneen minun pitäisi ottaa yhteyttä?

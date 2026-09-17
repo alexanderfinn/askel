@@ -1,0 +1,29 @@
+Вопрос касается…	Asia koskee…
+Я хотел бы попросить…	Haluaisin pyytää…
+Причина в том, что…	Syy on se, että…
+Например…	Esimerkiksi…
+Я не помню нужное слово, но имею в виду…	En muista oikeaa sanaa, mutta tarkoitan…
+Когда тебе подходит?	Milloin sinulle sopii?
+Тебе подходит вторник?	Sopiiko tiistai sinulle?
+Я не могу прийти, потому что мне нужно работать.	En voi tulla, koska minun täytyy tehdä töitä.
+Я хотел бы записаться на приём.	Haluaisin varata ajan.
+Я болею уже три дня.	Olen ollut sairas kolme päivää.
+Есть ли свободное время утром?	Onko aamulla vapaita aikoja?
+Я купил это вчера.	Ostin tämän eilen.
+Это не работает.	Tämä ei toimi.
+Я хотел бы получить деньги обратно.	Haluaisin rahani takaisin.
+Я жду вашего ответа.	Odotan vastaustanne.
+Когда вы сможете решить проблему?	Milloin voitte ratkaista ongelman?
+Я предпочитаю готовить дома.	Teen mieluummin ruokaa kotona.
+Для меня важнее всего цена.	Minulle tärkeintä on hinta.
+Я считаю, что домашняя еда вкусная.	Minusta kotiruoka on hyvää.
+Например, вчера я лёг спать поздно.	Esimerkiksi eilen menin myöhään nukkumaan.
+Я хотел бы попросить изменить время работы.	Haluaisin pyytää muutosta aukioloaikoihin.
+Я не успеваю туда после работы.	En ehdi sinne töiden jälkeen.
+Вы могли бы сообщить мне о решении?	Voisitteko ilmoittaa minulle päätöksestä?
+Буду ждать вашего ответа.	Jään odottamaan vastaustanne.
+Здравствуйте!	Hei!
+Спасибо за ваше сообщение.	Kiitos viestistä.
+В приложении — копия чека.	Liitteenä on kopio kuitista.
+Со мной можно связаться по телефону.	Minut tavoittaa puhelimitse.
+С уважением	Ystävällisin terveisin

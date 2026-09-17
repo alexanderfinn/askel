@@ -1,0 +1,30 @@
+В моей квартире проблема.	Asunnossani on ongelma.
+Когда мастер может прийти?	Milloin korjaaja voi tulla?
+Не могли бы вы сообщить…?	Voisitteko ilmoittaa…?
+Может быть, подойдёт вторник?	Sopisikohan tiistai?
+Эта услуга важна, потому что…	Palvelu on tärkeä, koska…
+заявка о неисправности	vikailmoitus
+компания по обслуживанию дома	huoltoyhtiö
+доставка	toimitus
+Из-под раковины течёт вода.	Pesualtaan alta vuotaa vettä.
+Я заметил проблему вчера вечером.	Huomasin ongelman eilen illalla.
+Я не могу пользоваться кухней из-за протечки.	En voi käyttää keittiötä vuodon takia.
+Не могли бы вы прислать мастера как можно скорее?	Voisitteko lähettää korjaajan mahdollisimman pian?
+Я дома после четырёх.	Olen kotona neljän jälkeen.
+Позвоните мне до приезда.	Soittakaa minulle ennen saapumista.
+Можно ли перенести доставку на пятницу?	Voisiko toimituksen siirtää perjantaille?
+Я не могу принять посылку утром.	En voi ottaa pakettia vastaan aamulla.
+Можно забрать посылку из пункта выдачи?	Voinko noutaa paketin noutopisteestä?
+Мне нужен более точный интервал доставки.	Tarvitsen tarkemman toimitusajan.
+Хорошая услуга доступна для всех.	Hyvä palvelu on kaikkien saatavilla.
+Библиотека предлагает гораздо больше, чем книги.	Kirjasto tarjoaa paljon muutakin kuin kirjoja.
+Личные консультации важны для многих.	Henkilökohtainen neuvonta on tärkeää monille.
+Не всё можно делать через интернет.	Kaikkea ei voi hoitaa verkossa.
+Запасной ключ находится у соседа.	Vara-avain on naapurilla.
+В квартиру можно войти универсальным ключом.	Asuntoon saa tulla yleisavaimella.
+Без моего разрешения входить нельзя.	Ilman lupaani ei saa tulla sisään.
+В соседней квартире ночью шумят.	Naapuriasunnossa melutaan öisin.
+Не могли бы вы убавить музыку?	Voisitteko laittaa musiikkia hiljaisemmalle?
+Я хочу сообщить об изменении адреса.	Haluan ilmoittaa osoitteenmuutoksesta.
+Мне нужна помощь с заполнением формы.	Tarvitsen apua lomakkeen täyttämisessä.
+Куда нужно отправить эту заявку?	Mihin tämä hakemus pitää lähettää?

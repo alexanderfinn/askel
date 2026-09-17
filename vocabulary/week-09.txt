@@ -1,0 +1,40 @@
+По моему мнению…	Minun mielestäni…
+Потому что…	Koska…
+Например…	Esimerkiksi…
+Но…	Mutta…
+Поэтому…	Siksi…
+мнение	mielipide
+привычка	tapa
+выбор	valinta
+причина	syy
+преимущество	etu
+недостаток	haitta
+Я предпочитаю готовить дома.	Teen mieluummin ruokaa kotona.
+Дома можно сэкономить деньги.	Kotona voi säästää rahaa.
+В ресторане не нужно готовить.	Ravintolassa ei tarvitse tehdä ruokaa.
+Для меня важнее всего цена.	Minulle tärkeintä on hinta.
+Это зависит от ситуации.	Se riippuu tilanteesta.
+Я считаю, что домашняя еда вкусная.	Minusta kotiruoka on hyvää.
+Я живу один, но не чувствую себя одиноким.	Asun yksin, mutta en tunne itseäni yksinäiseksi.
+Вместе жить дешевле.	Yhdessä asuminen on halvempaa.
+Мне нужно собственное пространство.	Tarvitsen omaa tilaa.
+Мы можем делить домашние дела.	Voimme jakaa kotityöt.
+Я хотел бы изменить свои привычки.	Haluaisin muuttaa tapojani.
+Я слишком много пользуюсь телефоном.	Käytän puhelinta liikaa.
+Я хотел бы раньше ложиться спать.	Haluaisin mennä aikaisemmin nukkumaan.
+Тогда у меня было бы больше сил.	Silloin jaksaisin paremmin.
+Например, вчера я лёг спать поздно.	Esimerkiksi eilen menin myöhään nukkumaan.
+Я согласен с тобой.	Olen samaa mieltä kanssasi.
+Я понимаю твою точку зрения.	Ymmärrän näkökulmasi.
+Я считаю иначе.	Olen eri mieltä.
+Попробуй гулять каждый день.	Kokeile kävelyä joka päivä.
+Это облегчает повседневную жизнь.	Se helpottaa arkea.
+Это отнимает много времени.	Se vie paljon aikaa.
+У обоих вариантов есть хорошие стороны.	Molemmissa vaihtoehdoissa on hyviä puolia.
+Не всем нравится одно и то же.	Kaikki eivät pidä samoista asioista.
+Мой собственный опыт показывает, что…	Oma kokemukseni osoittaa, että…
+Важно найти подходящее решение.	On tärkeää löytää sopiva ratkaisu.
+Я рекомендую это, потому что это просто.	Suosittelen tätä, koska se on helppoa.
+Начать можно с небольшого изменения.	Voi aloittaa pienestä muutoksesta.
+Это может помочь, но подходит не всем.	Se voi auttaa, mutta se ei sovi kaikille.
+Поэтому я выбираю этот вариант.	Siksi valitsen tämän vaihtoehdon.
