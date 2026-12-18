@@ -1,8 +1,9 @@
 (function(root){
 'use strict';
+const A=root.ArcadeCore||(typeof require!=='undefined'?require('./arcade-core.js'):null);
 const normalize=s=>String(s??'').normalize('NFC').toLocaleLowerCase('fi').replace(/[.,!?…:;"“”()]/g,'').replace(/\s+/g,' ').trim();
 const keyMatch=(answer,accepted)=>!!normalize(answer)&&accepted.some(a=>normalize(answer)===normalize(a));
-const freshState=()=>({version:2,cards:{},tasks:{},audio:{},sessions:{},days:{},nav:{week:1,view:'overview',day:1},resume:null});
+const freshState=()=>({version:2,arcade:{},cards:{},tasks:{},audio:{},sessions:{},days:{},nav:{week:1,view:'overview',day:1},resume:null});
 function interval(card,rating,now=Date.now()) {const level=card?.level||0;return {level:rating===2?Math.min(level+1,6):0,due:now+(rating===0?60000:(rating===1?1:[3,7,14,30,60,90,120][level])*86400000),updated:now};}
 function isObj(v){return !!v&&typeof v==='object'&&!Array.isArray(v);}
 function safeBackup(v){
@@ -34,13 +35,14 @@ function safeBackup(v){
    }
   }
  }
- const validNav=n=>isObj(n)&&Number.isInteger(n.week)&&n.week>=1&&n.week<=22&&['overview','vocabulary','tasks','audio','program'].includes(n.view);
+ s.arcade=A.validate(v.arcade||{});
+ const validNav=n=>isObj(n)&&Number.isInteger(n.week)&&n.week>=1&&n.week<=22&&['overview','vocabulary','tasks','audio','program','arcade'].includes(n.view);
  if(validNav(v.nav))s.nav={week:v.nav.week,view:v.nav.view,day:Math.max(1,Math.min(7,Number(v.nav.day)||1)),task:typeof v.nav.task==='string'?v.nav.task:undefined,group:typeof v.nav.group==='string'?v.nav.group:undefined};
  if(validNav(v.resume))s.resume={...v.resume,week:v.resume.week,view:v.resume.view};
  return s;
 }
 function mergeState(current,incoming){
- for(const group of ['cards','tasks','audio','sessions'])for(const [id,item] of Object.entries(incoming[group])){if(!current[group][id]||(item.updated||0)>(current[group][id].updated||0))current[group][id]=item;}
+ for(const group of ['cards','tasks','audio','sessions','arcade'])for(const [id,item] of Object.entries(incoming[group])){if(!current[group][id]||(item.updated||0)>(current[group][id].updated||0))current[group][id]=item;}
  for(const [day,n] of Object.entries(incoming.days))current.days[day]=Math.max(n,current.days[day]||0);
  if(incoming.resume&&(!current.resume||(incoming.resume.updated||0)>(current.resume.updated||0)))current.resume=incoming.resume;
  return current;
